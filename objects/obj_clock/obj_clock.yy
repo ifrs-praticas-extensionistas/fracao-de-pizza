@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_clock",
-    "path":"sprites/spr_clock/spr_clock.yy",
+    "name":"spr_clock_1",
+    "path":"sprites/spr_clock_1/spr_clock_1.yy",
   },
   "spriteMaskId":null,
   "visible":true,
